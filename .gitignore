@@ -1,0 +1,12 @@
+# Visual Studio et compilation
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+publication/
+dist/
+# Données privées de l'application
+*.sesame
+*.sesame.lock
+*.sesame.*.tmp

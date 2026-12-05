@@ -1,0 +1,23 @@
+OK  1  Refus d’un mot de passe maître trop court
+OK  2  Création, ajout, doublons de service permis et réglage du délai
+OK  3  Fichier chiffré sans valeurs de démonstration en clair
+OK  4  Persistance après fermeture et réouverture
+OK  5  Mauvais mot de passe refusé, fichier préservé
+OK  6  Le coffre existant ne peut pas être écrasé à la création
+OK  7  Contenu, tag et nonce altérés détectés
+OK  8  Fichier tronqué et paramètres de dérivation inconnus refusés
+OK  9  Exclusion des ouvertures concurrentes
+OK 10  Deux sauvegardes du même contenu emploient des nonces différents
+OK 11  Mise à jour, suppression et copie chiffrée réouvrable
+OK 12  Échec de sauvegarde sans modification du dernier état valide
+OK 13  Session fermée inutilisable pour une sauvegarde
+OK 14  Générateur : 15 combinaisons et deux longueurs limites
+OK 15  Validation des paramètres du générateur
+OK 16  Robustesse : longueur, motif courant, répétition et phrase longue
+OK 17  Réutilisation détectée entre deux fiches différentes
+OK 18  Requête par préfixe UTF-8, remplissage activé, suffixe positif en minuscules
+OK 19  Entrée de remplissage à zéro et absence de correspondance
+OK 20  Erreur HTTP, réponse vide, invalide ou uniquement du remplissage
+OK 21  Panne réseau et délai dépassé
+OK 22  Annulation demandée par l’utilisateur
+22 scénarios réussis.
